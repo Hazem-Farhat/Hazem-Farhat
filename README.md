@@ -1,12 +1,41 @@
-- 👋 Hi, I’m @Hazem-Farhat
-- 👀 I’m interested in Data Analysis and Business Intelligence
-- 🌱 I’m currently a Data Analyst at SOHATRAM 
-- 💞️ I’m looking to collaborate on Data analysis project,Data Visualization and Power BI projects.
-- 📫 How to reach me : **Via email**: zouka.farhat@gmail.com / farhat.hazem@sohatram.com.tn
-                        **Via LinkedIn:** https://www.linkedin.com/in/hazemfarhat/
-                        **Via Upwork:** https://www.upwork.com/freelancers/~01e8eea24ec0ae803f
+# Hi, I'm Hazem Farhat 👋
 
-<!---
-Hazem-Farhat/Hazem-Farhat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Data Engineering | Business Analytics
+
+Data professional based in Germany with hands-on experience in data integration, process automation, business intelligence and analytics across logistics, transportation, finance and e-commerce.
+
+My focus is on building reliable data pipelines and transforming complex business data into actionable insights.
+
+### Technical skills
+
+- **Programming:** Python, SQL, R
+- **Data integration:** ETL, REST APIs, data cleaning, process automation
+- **Databases:** SQL Server, MySQL
+- **Business intelligence:** Power BI, DAX, Tableau
+- **Tools:** Git, GitHub, Streamlit, Pandas
+
+### Currently learning
+
+- Microsoft Fabric and OneLake
+- Apache Spark and PySpark
+- Delta Lake and Medallion Architecture
+- Pipeline orchestration and automated data quality testing
+
+### Portfolio roadmap
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| Fleet Management Data Platform | Microsoft Fabric, PySpark, Power BI | Planned |
+| Financial Reconciliation Pipeline | Python, API integration, automated reconciliation | Planned portfolio redesign |
+| Inventory Management Analytics | SQL Server, Power BI | Existing project; portfolio review |
+| Healthcare Data Analysis | Python, Pandas, Power BI | Existing project; portfolio review |
+
+### About me
+
+- Background in Business Analytics and Business Information Systems
+- Based in Germany and authorized to work in Germany
+- Interested in Data Engineering and scalable data platforms
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/hazemfarhat/)
